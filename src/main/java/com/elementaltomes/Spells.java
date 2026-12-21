@@ -288,7 +288,7 @@ final class Spells {
         Vec3 look = p.getLookAngle();
         Set<LivingEntity> hit = new HashSet<>();
         p.setDeltaMovement(look.scale(1.9).add(0, 0.2, 0));
-        p.hurtMarked = true;
+
         p.resetFallDistance();
         Fx.sound(l, "minecraft:entity.ender_dragon.flap", p.position(), 1f, 1.6f);
         Fx.repeat(1, 10, i -> {
@@ -335,7 +335,7 @@ final class Spells {
     private static void updraft(ServerLevel l, ServerPlayer p) {
         Vec3 look = p.getLookAngle();
         p.setDeltaMovement(look.x * 0.3, 1.8, look.z * 0.3);
-        p.hurtMarked = true;
+
         p.resetFallDistance();
         Fx.effect(l, p, "slow_falling", 12, 0);
         Fx.ring(l, ModParticles.WIND, p.position().add(0, 0.3, 0), 1.5, 24);
