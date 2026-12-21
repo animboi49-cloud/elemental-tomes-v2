@@ -68,6 +68,6 @@ public class TomeItem extends Item {
     }
 
     private void message(ServerPlayer player, String text) {
-        player.sendSystemMessage(Component.literal(text).withStyle(element.color), true);
+        player.sendSystemMessage(Component.literal(text).withStyle(element.color));
     }
 }
