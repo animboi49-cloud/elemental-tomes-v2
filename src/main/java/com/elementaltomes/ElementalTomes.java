@@ -3,7 +3,7 @@ package com.elementaltomes;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerLifecycleEvents;
 import net.fabricmc.fabric.api.event.lifecycle.v1.ServerTickEvents;
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.CreativeModeTabs;
 import org.slf4j.Logger;
@@ -27,10 +27,10 @@ public class ElementalTomes implements ModInitializer {
         ServerTickEvents.END_SERVER_TICK.register(Scheduler::tick);
         ServerLifecycleEvents.SERVER_STOPPING.register(server -> Scheduler.clear());
 
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
-                .register(entries -> ModItems.TOMES.values().forEach(item -> entries.accept(item)));
-        ItemGroupEvents.modifyEntriesEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS)
-                .register(entries -> entries.accept(ModBlocks.SPELL_ALTAR_ITEM));
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.TOOLS_AND_UTILITIES)
+                .register(output -> ModItems.TOMES.values().forEach(output::accept));
+        CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.FUNCTIONAL_BLOCKS)
+                .register(output -> output.accept(ModBlocks.SPELL_ALTAR_ITEM));
 
         LOGGER.info("Elemental Tomes loaded: {} elements, {} moves.",
                 Element.values().length,
