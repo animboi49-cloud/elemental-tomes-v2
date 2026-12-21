@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "elemental_tomes",
+  "version": "${version}",
+  "name": "Elemental Tomes",
+  "description": "Spell books for seven elements - fire, water, wind, lightning, void, earth and ice - each with three spells.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.elementaltomes.ElementalTomes"
+    ],
+    "client": [
+      "com.elementaltomes.ElementalTomesClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": ">=26.3 <27",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

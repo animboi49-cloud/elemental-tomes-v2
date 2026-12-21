@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:flint",
+    "minecraft:lapis_lazuli"
+  ],
+  "result": {
+    "id": "elemental_tomes:earth_tome",
+    "count": 1
+  }
+}
