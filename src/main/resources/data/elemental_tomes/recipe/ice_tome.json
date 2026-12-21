@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:blue_ice",
+    "minecraft:lapis_lazuli"
+  ],
+  "result": {
+    "id": "elemental_tomes:ice_tome",
+    "count": 1
+  }
+}

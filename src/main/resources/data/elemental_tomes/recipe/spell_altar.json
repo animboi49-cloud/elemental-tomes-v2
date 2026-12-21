@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "LBL",
+    "ODO",
+    "OOO"
+  ],
+  "key": {
+    "L": "minecraft:lapis_lazuli",
+    "B": "minecraft:book",
+    "O": "minecraft:obsidian",
+    "D": "minecraft:diamond"
+  },
+  "result": {
+    "id": "elemental_tomes:spell_altar",
+    "count": 1
+  }
+}

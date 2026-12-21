@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "elemental_tomes:block/spell_altar"
+    }
+  }
+}

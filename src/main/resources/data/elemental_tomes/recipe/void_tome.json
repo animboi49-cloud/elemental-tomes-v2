@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:book",
+    "minecraft:ender_eye",
+    "minecraft:lapis_lazuli"
+  ],
+  "result": {
+    "id": "elemental_tomes:void_tome",
+    "count": 1
+  }
+}

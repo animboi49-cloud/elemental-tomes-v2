@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "elemental_tomes:block/spell_altar_top",
+    "bottom": "elemental_tomes:block/spell_altar_bottom",
+    "side": "elemental_tomes:block/spell_altar_side"
+  }
+}

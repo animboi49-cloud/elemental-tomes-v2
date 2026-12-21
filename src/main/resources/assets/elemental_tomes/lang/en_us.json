@@ -1,0 +1,11 @@
+{
+  "item.elemental_tomes.fire_tome": "Tome of Fire",
+  "item.elemental_tomes.water_tome": "Tome of Water",
+  "item.elemental_tomes.wind_tome": "Tome of Wind",
+  "item.elemental_tomes.lightning_tome": "Tome of Lightning",
+  "item.elemental_tomes.void_tome": "Tome of Void",
+  "item.elemental_tomes.earth_tome": "Tome of Earth",
+  "item.elemental_tomes.ice_tome": "Tome of Ice",
+  "block.elemental_tomes.spell_altar": "Spell Altar",
+  "item.elemental_tomes.spell_altar": "Spell Altar"
+}
