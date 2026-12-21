@@ -50,7 +50,7 @@ final class Fx {
     }
 
     static void msg(ServerPlayer p, String text) {
-        p.displayClientMessage(Component.literal(text), true);
+        p.sendSystemMessage(Component.literal(text), true);
     }
 
     static void later(int ticks, Runnable r) {
@@ -106,8 +106,7 @@ final class Fx {
     }
 
     static void push(Entity e, Vec3 velocity) {
-        e.setDeltaMovement(e.getDeltaMovement().add(velocity));
-        e.hurtMarked = true;
+        e.push(velocity);
     }
 
     /** First solid block along dir within range, or the far end of the range. */
