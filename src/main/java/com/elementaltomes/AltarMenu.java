@@ -12,7 +12,7 @@ import net.minecraft.world.SimpleContainer;
 import net.minecraft.world.entity.player.Inventory;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.inventory.ChestMenu;
-import net.minecraft.world.inventory.ClickType;
+import net.minecraft.world.inventory.ContainerInput;
 import net.minecraft.world.inventory.MenuType;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -72,7 +72,7 @@ public class AltarMenu extends ChestMenu {
 
     private void refresh() {
         for (int i = 0; i < 54; i++) {
-            box.setItem(i, named(new ItemStack(Items.GRAY_STAINED_GLASS_PANE), " ", ChatFormatting.DARK_GRAY));
+            box.setItem(i, named(new ItemStack(Items.GLASS_PANE), " ", ChatFormatting.DARK_GRAY));
         }
 
         Element[] all = Element.values();
@@ -122,7 +122,7 @@ public class AltarMenu extends ChestMenu {
     // ----------------------------------------------------------------- clicking
 
     @Override
-    public void clicked(int slotId, int button, ClickType clickType, Player player) {
+    public void clicked(int slotId, int button, ContainerInput clickType, Player player) {
         Element[] all = Element.values();
         if (slotId >= 1 && slotId <= all.length) {
             viewing = all[slotId - 1];
