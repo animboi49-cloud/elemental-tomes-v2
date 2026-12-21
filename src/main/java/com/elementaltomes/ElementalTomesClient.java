@@ -13,7 +13,7 @@ import net.minecraft.client.particle.WaterDropParticle;
 public class ElementalTomesClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
-        ParticleFactoryRegistry r = ParticleFactoryRegistry.getInstance();
+        ParticleProviderRegistry r = ParticleProviderRegistry.getInstance();
         r.register(ModParticles.FIRE, FlameParticle.Provider::new);
         r.register(ModParticles.BLUE_FLAME, FlameParticle.Provider::new);
         r.register(ModParticles.WATER, WaterDropParticle.Provider::new);
