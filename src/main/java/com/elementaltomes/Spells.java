@@ -50,7 +50,7 @@ final class Spells {
                 s("updraft", "Updraft", Items.FIREWORK_ROCKET, 300, "Rocket skyward, then drift down gently.", Spells::updraft),
                 s("razor_wind", "Razor Wind", Items.SHEARS, 80, "Three cutting crescents of wind fan out in front of you.", Spells::razorWind)));
         BY_ELEMENT.put(Element.LIGHTNING, List.of(
-                s("spark", "Spark", Items.LIGHTNING_ROD, 50, "Fires a spark; lightning strikes wherever it lands.", Spells::spark),
+                s("spark", "Spark", Items.COPPER_INGOT, 50, "Fires a spark; lightning strikes wherever it lands.", Spells::spark),
                 s("chain_lightning", "Chain Lightning", Items.COPPER_INGOT, 120, "Lightning leaps from enemy to enemy, up to six targets.", Spells::chainLightning),
                 s("thunder_strike", "Thunder Strike", Items.TRIDENT, 300, "Three bolts crash down in a triangle around the target.", Spells::thunderStrike),
                 s("static_field", "Static Field", Items.AMETHYST_SHARD, 240, "A crackling aura that zaps everything nearby and speeds you up.", Spells::staticField),
@@ -146,7 +146,6 @@ final class Spells {
             Fx.push(e, e.position().subtract(p.position()).normalize().scale(0.6).add(0, 0.3, 0));
         }
         p.setDeltaMovement(h.x * 0.6, 1.5, h.z * 0.6);
-        p.hurtMarked = true;
         p.resetFallDistance();
         Fx.sound(l, "minecraft:entity.blaze.shoot", p.position(), 1f, 0.5f);
         Fx.repeat(2, 14, i -> {
